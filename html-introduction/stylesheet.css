@@ -1,0 +1,49 @@
+link rel="preconnect" href="https://fonts.googleapis.com"
+link rel="preconnect" href="https://fonts.gstatic.com" crossorigin
+link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,600;0,700;1,400;1,600;1,700&display=swap" rel="stylesheet"
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+body {
+    padding: 2rem ;
+    border: 5rem ;
+    background-color: #fff1c9
+}
+    
+#container {
+    max-width: 90%;
+    background-color: white;
+    align-self: center;
+    padding: 2rem ;
+    margin: 0 auto;
+}
+
+main {    
+    background-color: white;
+    padding: 2rem
+}
+
+h1 {
+    text-align: center
+}
+   
+h4 {
+    text-align: center
+    }
+
+ul {
+    text-align: center;
+}
+
+img {
+    width: 45rem;
+    height: auto;
+    display: block;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+}
