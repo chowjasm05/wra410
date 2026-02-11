@@ -5,12 +5,12 @@
 - Instead of a bright neon green, I chose a lighter and more pastel shade of green for the background and a darker shade of green for the navbar for visual contrast.
 - I relied on a tutorial from w3schools when structuring the navbar, especially for the vertical version
 ### bad.css
-- I didn't have buch planned for the bad.css at the beginning other than using really obnoxious font that would be hard to read even when the font size was big which ultimately led me to use the 'Moo La La' font
-- During the process of making the bad.css, I started having fun with adding unnecessary things like gradients, drop shadows, and the elmo gif for the background
+- I didn't have much planned for the bad.css at the beginning other than using really obnoxious font that would be hard to read even when the font size was big which ultimately led me to use the 'Moo La La' font
+- During the process of making the bad.css, I started having fun with adding unnecessary things like gradients, drop shadows, and the elmo gif for the background (which I am very proud of)
 - The transitions used were aimed to make the experience as unpleasant as possible
 - ex: making the list items vertical which is hard to read on top of low contrast with the background and having them horizontal and darker in color when hovered on
 - the vertical orientation also made it so the already thick navbar was extended even furthur when the screen was under 769px
-- I used the most tutorials for the bad.css since I wanted to add so many different things: gif background, gradient, drop shadow on text; these were tutorials mainly from websites like w3schools and stackoverflow
+- I used the most tutorials for the bad.css since I wanted to add so many different things: gif background, gradient, drop shadow on text, etc.; these were tutorials mainly from websites like w3schools and stackoverflow
 ### favicon
 - I just really like pingu...
 - The original jpeg was from pinterest which I cropped and put into an online converter that converted it into a .ico file
