@@ -1,7 +1,6 @@
 /* google fonts need to be put here starting with '@import' */
 @import url(https://fonts.googleapis.com/css2?family=Moo+Lah+Lah&display=swap);
 
-
 /*
 css reset - this sets ALL elements to have zero padding and margin, 
 and to display in the more logical border-box style
@@ -29,7 +28,7 @@ h1 {
 	font-size: 4rem;
 	text-align: center;
 	color: rgb(78, 23, 6);
-	padding: 3rem;
+	padding: 1rem;
 }
 
 nav ul {
@@ -38,7 +37,7 @@ nav ul {
 	font-size: 3rem;
 	text-transform: uppercase;
 	background-image: linear-gradient(to bottom, rgb(46, 19, 1), rgb(129, 43, 3));
-	padding-top: 4rem;
+	padding-top: 3rem;
 }
 
 nav ul li {
