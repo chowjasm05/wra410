@@ -18,9 +18,62 @@ and to display in the more logical border-box style
 body {
 	background-color: #ebff37;
 	font-family: 'Moo Lah Lah', sans-serif;
+	background-image: url('elmo.gif'); 
+    background-position: center; 
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
 }
 
 h1 {
-	font-size: 5rem;
-	text-align: right;
+	font-size: 4rem;
+	text-align: center;
+	color: rgb(78, 23, 6);
+	padding: 3rem;
+}
+
+nav ul {
+	display: flex;
+	justify-content: center;
+	font-size: 3rem;
+	text-transform: uppercase;
+	background-image: linear-gradient(to bottom, rgb(46, 19, 1), rgb(129, 43, 3));
+	padding-top: 4rem;
+}
+
+nav ul li {
+	padding-left: 5rem;
+	padding-right: 5rem;
+	text-shadow:#572d06 1px 0 10px;
+	list-style: none;
+	writing-mode: vertical-rl;
+}
+
+nav ul li a {
+	text-decoration: none;
+	color: rgb(102, 41, 5);
+	padding: 1rem;
+}
+
+nav a.current {
+	background-image: linear-gradient(to top, rgb(46, 19, 1), rgb(129, 43, 3));
+}
+
+nav ul li a:hover {
+	writing-mode: horizontal-tb;
+	color: rgb(61, 27, 3);
+	text-shadow:rgb(32, 16, 1) 20px 0 20px;
+}
+
+@media screen and (max-width: 768px) {
+	nav ul {
+		display: flex;
+		flex-direction: column;
+		align-items: center;
+	}
+	nav ul li a {
+		display: flex;
+		text-decoration: none;
+		padding: 1rem;
+	}
 }
