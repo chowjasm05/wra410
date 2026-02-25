@@ -1,0 +1,82 @@
+<!doctype html>
+
+<html lang="en-US">
+
+	<head>
+
+		<title>WRA Assignment 02</title>
+
+		<meta charset="utf-8">
+		<meta name="viewport" content="width=device-width, initial-scale=1.0">
+		<link rel="stylesheet" href="css/stylesheet.css">
+
+	</head>
+
+
+	<body>
+
+		<h1>Design Your Own Blindbox</h1>
+
+		<div class="container">
+			<div class="content">
+					<h2>Pick Your Character</h2>
+					<div class="custom-select" id="customSelect">
+					<button class="select-button" id="selectButton" aria-expanded="false">Select Character</button>
+						<div class="select-dropdown" id="selectDropdown" onchange="changeImage()">
+							<a href="#" data-value="skullpanda" onclick="changeImage('Skullpanda.jpg')">SkullPanda</a>
+							<a href="#" data-value="smiski" onclick="changeImage('Smiski.jpg')">Smiski</a>
+							<a href="#" data-value="labubu" onclick="changeImage('Labubu.jpg')">Labubu</a>
+							<a href="#" data-value="hirono" onclick="changeImage('Hirono.jpg')">Hirono</a>
+							<a href="#" data-value="nyato" onclick="changeImage('Nyota.jpg')">Nyota</a>
+						</div>
+					</div>
+						
+				<h2>What is your series' name?</h2>
+					<div class="SeriesName">
+						<label for="userInput"></label>
+						<input type="text" id="userInput" name="userInput">
+					</div>
+				
+				<h2>How many figures are in your series?</h2>
+					<select class="quantity" id="quantity">
+						<option value="6">6</option>
+						<option value="8">8</option>
+						<option value="10">10</option>
+						<option value="12">12</option>
+					</select>
+					
+				
+				<h2>Attach concept photos below</h2>
+					<form action="/your_upload_endpoint" method="post" enctype="multipart/form-data">
+						<div class="file-attachment-section">
+							<label for="file-upload" class="custom-file-label">Choose a file</label>
+							<input type="file" id="file-upload" name="uploadedFile" accept=".jpg, .png, .pdf">
+							<span id="file-name-display">No file selected</span>
+						</div>
+					</form>
+			</div>
+			
+			<div class="Prototype">
+				<img height="300" id="displayImage" src="Prototype.jpg" alt="Selected character">
+				<h2 id="seriesNameDisplay">(Name of series)</h2>			
+			</div>
+
+		</div>
+		
+
+
+		<button class="clickButton">Submit Design</button>
+
+		<div id="popup-overlay" class="overlay">
+			<div class="popup">
+				<h2>Congratulations!</h2>
+				<p>Your design has been submitted successfully!</p>
+				<button id="close-button">Close</button>
+			</div>
+		</div>
+		
+		<script src="js/script.js"></script>
+		
+	</body>
+
+</html>
