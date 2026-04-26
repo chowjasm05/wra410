@@ -104,18 +104,27 @@ body {
     background-color: rgba(0, 0, 0, .6);
 }
 
-.audioToggle:hover, 
-.audioToggle:focus {
+.audioToggle:hover {
     color: rgba(255,255,255,0.5);
     background-color: rgba(0, 0, 0, .2);
 }
 
-.auidioToggle.muted {
+.audioToggle.muted {
     color: rgba(255, 255, 255, .5);
     background-color: rgba(0, 0, 0, .2);
+}
+
+.audioToggle.muted:hover {
+    color: rgba(255, 255, 255);
+    background-color: rgba(0, 0, 0, .6)
 }
 
 .audioToggle.unmuted {
     color: rgba(255, 255, 255);
     background-color: rgba(0, 0, 0, .6)
+}
+
+.audioToggle.unmuted:hover {
+    color: rgba(255,255,255,0.5);
+    background-color: rgba(0, 0, 0, .2);
 }
