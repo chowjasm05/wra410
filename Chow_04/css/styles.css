@@ -76,10 +76,46 @@ body {
     background-color: rgba(0, 0, 0, .4);
 }
 
+.caruousel-button:focus {
+    outline: none;
+}
+
+
 .carousel-button.prev {
     left: 1rem;
 }
 
 .carousel-button.next {
     right: 1rem;
+}
+
+.audioToggle {
+    position: absolute;
+    z-index: 3;
+    background: none;
+    border: none;
+    font-size: 4rem;
+    bottom: 1rem;
+    right: 1rem;
+    color: rgba(255, 255, 255);
+    cursor: pointer;
+    border-radius: .25rem;
+    padding: 0 .5rem;
+    background-color: rgba(0, 0, 0, .6);
+}
+
+.audioToggle:hover, 
+.audioToggle:focus {
+    color: rgba(255,255,255,0.5);
+    background-color: rgba(0, 0, 0, .2);
+}
+
+.auidioToggle.muted {
+    color: rgba(255, 255, 255, .5);
+    background-color: rgba(0, 0, 0, .2);
+}
+
+.audioToggle.unmuted {
+    color: rgba(255, 255, 255);
+    background-color: rgba(0, 0, 0, .6)
 }
